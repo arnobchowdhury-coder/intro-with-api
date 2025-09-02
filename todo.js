@@ -1,8 +1,8 @@
-const loadTodo = () => {
+const loadTodo = async() => {
   const url = " https://jsonplaceholder.typicode.com/todos"
-  fetch(url)
-    .then(res => res.json())
-    .then((data) => displayTodo(data));
+  const res = await fetch(url)
+  const data = await res.json();
+  displayTodo(data);
  
 };
 
@@ -13,11 +13,10 @@ const loadTodo = () => {
 //     "completed": true
 // }
 
-const displayTodo = (todos) => {
+const displayTodo = async(todos) => {
   //1. 
   const todoContainer = document.getElementById('todo-container');
   todoContainer.innerText = '';
-
   todos.forEach(todo => {
     console.log(todo)
 
