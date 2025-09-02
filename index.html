@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INTRO WITH API AND JSON</title>
+  <style>
+    #post-container {
+      max-width: 1160px;
+      margin: 50px auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-gap: 20px;
+      row-gap: 30px;
+    }
+
+    .post-card {
+      border: 2px solid #ddd;
+      padding: 10px;
+      color: rgb(0, 7, 12);
+      background-color: rgb(155, 155, 222);
+      border-radius: 10px;
+      box-shadow: 1px 1px 1px 1px gray;
+      height: 100%;
+    }
+
+    .post-card p {
+      text-align: justify;
+    }
+  </style>
+</head>
+
+<body>
+  <button style="font-size: 30px; font-weight:bold;" onclick="loadData()">LOAD DATA</button>
+  <br>
+  <br>
+  <button style="font-size: 30px; font-weight:bold;" onclick="loadPost()">Load Posts</button>
+
+  <!-- <ol id="post-container"></ol> -->
+  <h1>All Post</h1>
+  <div id="post-container">
+
+  </div>
+
+  <script src="./script.js"></script>
+  <script src="./posts.js"></script>
+</body>
+
+</html>
